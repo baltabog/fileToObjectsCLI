@@ -1,0 +1,4 @@
+name,knownProperty1,knownProperty2,cf#_#cf1,cf#_#cf2,cf#_#cf3,cf#_#cf4
+obj1Name,kp1.1,kp2.1,,cf2.1,,cf4.1
+obj2Name,kp1.2,,cf1.2,,,cf4.2
+obj3Name,kp1.3,kp2.3,cf1.3,cf2.3,cf3.3,

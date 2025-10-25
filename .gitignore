@@ -22,3 +22,9 @@
 # virtual machine crash logs, see http://www.java.com/en/download/help/error_hotspot.xml
 hs_err_pid*
 replay_pid*
+/cli.iml
+/.idea/
+/cli/target/maven-status/maven-compiler-plugin/compile/default-compile/createdFiles.lst
+/cli/dependency-reduced-pom.xml
+/cli/target/maven-status/maven-compiler-plugin/compile/default-compile/inputFiles.lst
+/cli/target/maven-archiver/pom.properties

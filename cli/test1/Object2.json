@@ -1,0 +1,16 @@
+[
+  {
+    "name": "obj2Name",
+    "knownProperty1": "kp-2",
+    "cf": [
+      {
+        "name": "cf2",
+        "value": "cf2.2"
+      },
+      {
+        "name": "cf5",
+        "value": "cf5.2"
+      }
+    ]
+  }
+]
